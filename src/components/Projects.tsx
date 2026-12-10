@@ -20,7 +20,7 @@ const Projects = () => {
     {
     title: "Sales Performance Dashboard",
     description:
-      "An interactive dashboard that helps teams monitor sales health, spot trends early, and turn insights into revenue-growing actions.",
+      "An interactive dashboard for tracking sales, comparing product performance and spotting trends across customers and regions.",
     image:
       "https://res.cloudinary.com/dx2qp6k0j/image/upload/f_auto,q_auto,w_1200/v1757962795/Sales_Dashboard_vfmupg.png",
     technologies: ["Streamlit", "Plotly", "Pandas", "Python","PowerBi"],
@@ -28,24 +28,24 @@ const Projects = () => {
       "https://janejeshen-sales-performance-dashboard-streamlit-app-ggstz8.streamlit.app/",
     githubUrl: "https://github.com/janejeshen/Sales-Performance-Dashboard",
     insights: [
-      "Seasonal trends - see which months are busy and which are slow to plan promotions and staffing.",
-      "Customer groups - understand what different types of customers like so you can offer them the right deals.",
-      "Top customers - spot your best buyers so you can give them special care and loyalty rewards.",
-      "Profitable products - know which items bring in the most profit and which ones might need a rethink.",
-      "Bigger baskets - track average order sizes and encourage people to buy more with bundles or upsells.",
-      "Smart discounts - make sure sales promotions don’t cut too deeply into profits.",
-      "Future trends - use past patterns to predict what’s coming and prepare ahead.",
+      "Sales trends: See which months are busy and which are slow.",
+      "Customer groups: Compare buying habits across different customer types.",
+      "Top customers: Identify your regular and high-value buyers.",
+      "Product performance: See which items bring in the most profit.",
+      "Order sizes: Track average order values and how they change.",
+      "Discounts: Check how promotions affect sales and profit.",
+      "Sales forecasts: Use past trends to help plan ahead.",
     ],
     }
 ,
     {
       title: "AgroVision AI",
       description:
-        "AgroVision AI helps farmers and communities make better use of their land. It started with a challenge in Côte d’Ivoire, a country known for cocoa, rubber, and oil palm, but it can be used across West Africa for many other crops. Normally, finding out what crops are growing requires long and costly farm visits that can still have mistakes. AgroVision AI makes this easier by using satellite images and smart computer tools to identify crops. This saves time and money, while giving more accurate results to support better planning, higher yields, and sustainable farming.",
+        "Used satellite images and machine learning to identify cocoa, rubber and oil palm plantations in Côte d’Ivoire. The project explores how this approach can make crop mapping faster and support better land-use planning.",
       insights: [
-        "Helps avoid expensive and error-prone farm visits by using satellite images and smart tools.",
-        "Makes it easier to plan land use, predict harvests, and support sustainable farming.",
-        "Can be used for many different crops and countries across West Africa.",
+        "Uses satellite images to reduce the need for repeated farm visits.",
+        "Can support crop mapping and land-use planning.",
+        "The approach could be adapted for other crops and locations.",
       ],
       image: "https://res.cloudinary.com/dx2qp6k0j/image/upload/v1757962612/Agrovision_AI_fdfqkr.png",
       technologies: [
@@ -70,7 +70,7 @@ const Projects = () => {
     {
       title: "lodgenius – Hotel & Airbnb Recommendation System",
       description:
-        "An intelligent recommendation engine that leverages machine learning and data analytics to suggest the best hotels and Airbnbs tailored to user preferences and behavior. Features data preprocessing, model training, and evaluation to improve lodging choices.",
+        "A recommendation system that uses machine learning to suggest hotels and Airbnbs based on preferences such as price, location and reviews.",
       image: "https://res.cloudinary.com/dx2qp6k0j/image/upload/v1757962647/LodGenius_vznrbm.png",
       technologies: [
         "Python", "Pandas", "NumPy", "Scikit-learn", "SciPy",
@@ -79,21 +79,21 @@ const Projects = () => {
       ],
       githubUrl: "https://github.com/janejeshen/lodgenius-Hotel-Airbnb-Recommendation-System",
       insights: [
-        "Delivers personalized lodging suggestions based on price, location, and reviews.",
-        "Uncovers travel patterns and predicts user preferences using machine learning.",
+        "Suggests places to stay based on price, location and reviews.",
+        "Uses travel and review patterns to learn what users may prefer.",
       ]
     }
 ,
     {
       title: "HemaSpectra – Blood Health Classifier",
       description:
-        "A simple AI tool that looks at how light passes through a tiny blood sample and predicts three common health markers: HDL (the “good” cholesterol), hemoglobin, and LDL (the “bad” cholesterol). It turns complex readings into clear, easy-to-read results and shows how accurate the predictions are.",
+        "A machine learning tool that uses light readings from blood samples to estimate HDL, hemoglobin and LDL levels. It also presents the predictions and model performance in a clear format.",
       image: "https://res.cloudinary.com/dx2qp6k0j/image/upload/v1757962621/HemaSpectra_j2f26q.png",
       technologies: ["Python", "Jupyter Notebook", "scikit-learn (machine learning)", "Pandas", "NumPy", "Matplotlib"],
       githubUrl: "https://github.com/janejeshen/HemaSpectra-Classifier",
       insights: [
-        "Gives quick, understandable health signals without heavy lab work.",
-        "Highlights results that may need a closer look by a professional."
+        "Presents predicted health markers in an easy-to-read format.",
+        "Can flag results that may need review by a qualified health professional."
       ]
     }
 ,
@@ -110,7 +110,7 @@ const Projects = () => {
             </span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            A collection of my recent work showcasing different technologies and creative solutions
+            A few projects I've worked on, using data to explore problems and build practical solutions.
           </p>
         </div>
 

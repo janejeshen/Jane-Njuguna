@@ -51,15 +51,15 @@ export const hero = {
   statusBadge: "Open to opportunities",
   firstName: "Jane Njeri",
   lastName: "Njuguna",
-  subheading: "Building AI, Analytics & Data Products That Drive Impact",
-  roleLine: "Data Analyst | Data Engineer | Data Scientist",
+  subheading: "Data Analytics, Machine Learning and AI with a growing focus on Data Engineering",
+  roleLine: "Data Analyst | Data Science & Machine Learning | Aspiring Data Engineer",
   positioning:
-    "I turn messy data into clear insights, useful products and decisions people can act on.",
+    "I work with data to answer questions, solve problems and make information easier to understand.",
   deGrowth:
-    "I am currently deepening my Data Engineering skills across data pipelines, databases, cloud, orchestration, transformation and scalable data systems — building the foundation to ship complete, production-ready data products.",
+    "I'm building my data engineering skills through practical work with ETL, data pipelines, databases, Docker, dbt and cloud technologies.",
 } as const;
 
-export const brandTagline = "Data Analyst | Data Engineer | Data Scientist";
+export const brandTagline = "Data Analyst | Data Science & Machine Learning | Aspiring Data Engineer";
 
 export const capabilities = [
   {
@@ -68,7 +68,7 @@ export const capabilities = [
     title: "Data Analytics",
     icon: BarChart3,
     description:
-      "Turning raw data and business questions into clear dashboards, KPIs and reporting that people can act on.",
+      "Analyzing data and building dashboards that help people understand results and make informed decisions.",
     tools: ["SQL", "Power BI", "BI", "Dashboards", "Business Insights"],
   },
   {
@@ -77,7 +77,7 @@ export const capabilities = [
     title: "Data Engineering",
     icon: Database,
     description:
-      "Building reliable pipelines, transformation and cloud data foundations — an active area of professional growth.",
+      "Learning to build data pipelines, work with databases and manage data transformations as I grow my data engineering skills.",
     tools: ["Python", "Pipelines", "dbt", "Docker", "AWS", "Warehousing"],
   },
   {
@@ -86,7 +86,7 @@ export const capabilities = [
     title: "Data Science",
     icon: Brain,
     description:
-      "Designing predictive models and AI applications — from statistics and machine learning to NLP and geospatial modeling.",
+      "Using statistics and machine learning to explore data, make predictions and work on AI applications.",
     tools: ["Machine Learning", "Statistics", "AI", "NLP", "Geospatial"],
   },
 ] as const;
@@ -153,7 +153,7 @@ export const projects: Project[] = [
     title: "Sentinel-2 Multi-Temporal Crop Classification",
     category: "Geospatial AI",
     description:
-      "Solved a pixel-level crop-mapping problem for the Zindi Cote d'Ivoire Byte-Sized Agriculture Challenge by turning multi-temporal Sentinel-2 satellite imagery into a machine learning pipeline that distinguishes cocoa, rubber, and oil palm plantations for scalable agricultural intelligence.",
+      "Used multi-date Sentinel-2 satellite images and machine learning to classify cocoa, rubber and oil palm plantations for the Zindi Côte d'Ivoire Byte-Sized Agriculture Challenge.",
     image:
       "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
     tags: ["Python", "LightGBM", "Rasterio", "GeoPandas", "Scikit-learn"],
@@ -164,13 +164,13 @@ export const projects: Project[] = [
     visual: "geospatial",
     details: {
       problem:
-        "Cocoa, rubber and oil palm are often confused at the pixel level in satellite imagery, making large-scale plantation mapping unreliable for agricultural planning.",
+        "Cocoa, rubber and oil palm can look similar in satellite images, which makes it difficult to tell the crops apart when mapping large areas.",
       approach:
-        "Built a multi-temporal machine learning pipeline that engineers features from time-series Sentinel-2 bands and trains a gradient-boosting classifier to separate the three crop types.",
+        "Prepared features from Sentinel-2 images taken over time and trained a gradient-boosting model to classify the three crop types.",
       data: "Multi-temporal Sentinel-2 satellite imagery with pixel-level labels from the Zindi Cote d'Ivoire Byte-Sized Agriculture Challenge.",
       keyFindings:
-        "Exploiting the temporal dimension of satellite imagery improves separation between spectrally similar tree crops versus single-date snapshots.",
-      impact: "Earned 2nd Place - Top Female in the challenge and validated an approach that scales to repeatable agricultural intelligence.",
+        "Using images from different dates helped the model distinguish crops that can look similar in a single satellite image.",
+      impact: "Earned 2nd Place - Top Female in the challenge.",
       more: [
         { label: "Category", text: "Geospatial AI" },
         { label: "Ranking", text: "2nd Place - Top Female (Zindi)" },
@@ -188,7 +188,7 @@ export const projects: Project[] = [
     title: "Climate & Health Risk Prediction",
     category: "Machine Learning",
     description:
-      "Built an ensemble gradient-boosting solution for the AI4EAC Health Challenge that predicts climate-sensitive deaths in low-resource settings using demographic, climate, and vegetation features.",
+      "Built an ensemble machine learning model for the AI4EAC Health Challenge to predict climate-related deaths using demographic, climate and vegetation data.",
     image:
       "https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1200&q=80",
     tags: ["Python", "LightGBM", "Scikit-learn", "Pandas", "Feature Engineering"],
@@ -199,13 +199,13 @@ export const projects: Project[] = [
     visual: "climate",
     details: {
       problem:
-        "Climate-sensitive diseases and deaths are under-measured in low-resource settings, leaving public health teams without forward-looking risk signals.",
+        "In low-resource settings, climate-related health risks can be difficult to track, making it harder to plan ahead.",
       approach:
-        "Engineered demographic, climate and vegetation features and trained an ensemble of gradient-boosting models to predict climate-sensitive mortality risk.",
+        "Prepared demographic, climate and vegetation features and trained a group of gradient-boosting models to estimate climate-related health risks.",
       data: "Demographic, climate and vegetation features provided for the AI4EAC Health Challenge, covering low-resource geographies.",
       keyFindings:
-        "Combining demographic context with climate and vegetation signals produced more stable risk predictions than climate features alone.",
-      impact: "Delivered an interpretable predictive workflow public health teams can use for planning and early warning.",
+        "Combining demographic, climate and vegetation data gave the models more information than using climate data alone.",
+      impact: "Created a prediction workflow that can support planning and help identify possible areas of risk.",
       more: [
         { label: "Category", text: "Machine Learning" },
         { label: "Setting", text: "AI4EAC Health Challenge" },
@@ -223,7 +223,7 @@ export const projects: Project[] = [
     title: "Sales Performance Dashboard",
     category: "Business Intelligence",
     description:
-      "Designed an interactive dashboard that helps teams monitor sales health, spot seasonal trends early, and turn customer and product insights into revenue-growing actions.",
+      "Built an interactive dashboard to track sales, compare product performance and explore trends across customers, regions and time.",
     image:
       "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
     tags: ["Power BI", "Streamlit", "Python", "Pandas"],
@@ -235,13 +235,13 @@ export const projects: Project[] = [
     visual: "dashboard",
     details: {
       problem:
-        "Sales teams lacked a single, real-time view of revenue health, product performance and seasonal movement, slowing down decision-making.",
+        "Sales information can be spread across different records, making it harder to follow performance and spot changes over time.",
       approach:
-        "Designed an interactive dashboard flow that monitors sales KPIs, surfaces seasonal and customer trends, and points teams toward revenue-growing actions.",
+        "Created dashboard views for sales KPIs, customer activity and seasonal trends so users can explore performance in one place.",
       data: "Sales transaction data covering products, customers, regions and time — prepared and cleaned with Python and Pandas.",
       keyFindings:
-        "Clear trend and seasonality views make it faster for teams to spot when, where and why sales move.",
-      impact: "A live, self-service dashboard that turns raw sales data into monitoring and action-ready insight.",
+        "The dashboard makes it easier to compare sales over time and see which products, customers and regions stand out.",
+      impact: "The dashboard gives users a simple way to explore sales performance and identify trends.",
       more: [
         { label: "Category", text: "Business Intelligence" },
         { label: "Status", text: "Live demo available" },
@@ -259,7 +259,7 @@ export const projects: Project[] = [
     title: "Medical Appointment No-Show Analysis",
     category: "Machine Learning",
     description:
-      "Analyzed patient appointment data through EDA and statistical testing to uncover the behavioral and operational drivers behind missed medical appointments, translating findings into practical attendance recommendations.",
+      "Explored medical appointment data and used statistical tests to understand patterns linked to missed appointments and suggest ways to improve attendance.",
     image:
       "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=80",
     tags: ["Python", "Pandas", "Seaborn", "Statistical Testing"],
@@ -270,13 +270,13 @@ export const projects: Project[] = [
     visual: "analytics",
     details: {
       problem:
-        "Missed medical appointments waste capacity and degrade care, but the drivers behind no-shows were not well understood.",
+        "Missed appointments affect how clinics plan their time and serve patients. Understanding why they happen can help improve attendance.",
       approach:
-        "Ran exploratory data analysis and statistical hypothesis testing on appointment records to isolate behavioral and operational factors linked to no-shows.",
+        "Cleaned and explored appointment records, then used statistical tests to check which factors were linked to missed visits.",
       data: "Patient appointment records with demographics, scheduling details and attendance outcomes.",
       keyFindings:
-        "Clear patterns across scheduling channels, wait times and patient attributes provide actionable levers for attendance planning.",
-      impact: "Practical, evidence-based recommendations for reducing missed appointments and improving attendance.",
+        "The analysis showed patterns in appointment timing, waiting periods and patient details that may help explain missed visits.",
+      impact: "Shared recommendations based on the analysis to help improve appointment attendance.",
       more: [
         { label: "Category", text: "Statistical Analytics" },
         { label: "Method", text: "EDA & Hypothesis Testing" },
@@ -296,22 +296,22 @@ export const achievements = [
   {
     icon: Trophy,
     title: "Top Female Competition Award",
-    text: "Recognized for strong performance in a data science competition.",
+    text: "Received recognition for my performance in a data science competition.",
   },
   {
     icon: Medal,
     title: "Top 10 Competition Finish",
-    text: "Ranked among the top participants in a competitive data challenge.",
+    text: "Finished among the top participants in a data challenge.",
   },
   {
     icon: BarChart3,
     title: "30+ Dashboards Delivered",
-    text: "Built interactive dashboards supporting reporting and decision-making.",
+    text: "Created interactive dashboards for reporting and business decisions.",
   },
   {
     icon: Folder,
     title: "10+ Projects Completed",
-    text: "Hands-on experience spanning analytics, BI, machine learning and AI.",
+    text: "Completed projects in data analysis, business intelligence, machine learning and AI.",
   },
 ] as const;
 
@@ -349,10 +349,10 @@ export const skillCategories = [
 ] as const;
 
 export const dataEngineeringJourney = {
-  eyebrow: "Currently Going Deeper",
+  eyebrow: "Currently Learning",
   title: "Data Engineering",
   nodes: ["SQL", "Python", "Docker", "dbt", "AWS", "Data Pipelines", "Warehousing"],
-  text: "Currently strengthening my data engineering foundations — from reliable pipelines and transformations to cloud-based data platforms.",
+  text: "I'm building my data engineering skills through practical work with pipelines, data transformations and cloud platforms.",
 } as const;
 
 export interface ExperienceContribution {
@@ -377,26 +377,26 @@ export const experience: ExperienceEntry[] = [
     employmentType: "Professional Experience",
     period: "July 2023 — Dec 2023",
     summary:
-      "Delivered analytics and BI support for sales and business operations — turning transaction and product data into dashboards and reports that helped teams monitor performance and act faster.",
+      "Worked with sales and product data to prepare reports and dashboards that helped the team keep track of business performance.",
     contributions: [
       {
         category: "BI & Dashboards",
-        description: "Built Power BI dashboards for business insights.",
+        description: "Built Power BI dashboards to help the team review business performance.",
         icon: LayoutDashboard,
       },
       {
         category: "Business Metrics",
-        description: "Translated business questions into measurable metrics.",
+        description: "Turned business questions into metrics the team could track.",
         icon: Target,
       },
       {
         category: "Reporting",
-        description: "Improved reporting workflows.",
+        description: "Helped make regular reporting easier to manage.",
         icon: FileBarChart,
       },
       {
         category: "Decision Support",
-        description: "Supported data-driven decision making.",
+        description: "Used reports and analysis to support business decisions.",
         icon: Lightbulb,
       },
     ],
@@ -407,7 +407,7 @@ export const experience: ExperienceEntry[] = [
     employmentType: "Part-time",
     period: "June 2025 — Sep 2025",
     summary:
-      "Supported educational data work — analyzing operational datasets and building reports and dashboards that helped stakeholders understand performance and make informed decisions.",
+      "Analyzed operational data and prepared reports and dashboards to help the team understand performance.",
     contributions: [
       {
         category: "Data Analysis",
@@ -421,7 +421,7 @@ export const experience: ExperienceEntry[] = [
       },
       {
         category: "Decision Support",
-        description: "Supported data-driven decisions.",
+        description: "Helped the team use data when making decisions.",
         icon: Lightbulb,
       },
       {
@@ -442,22 +442,22 @@ export interface CareerStage {
 export const careerTimeline: CareerStage[] = [
   {
     title: "Data Analytics",
-    description: "Clean data, answer questions and surface insights through analysis, dashboards and reporting.",
+    description: "Clean and explore data, answer questions and share findings through reports and dashboards.",
     icon: BarChart3,
   },
   {
     title: "Business Intelligence",
-    description: "Turn metrics and KPIs into dashboards that drive faster, more confident decisions.",
+    description: "Build dashboards that help people follow key metrics and understand performance.",
     icon: LayoutDashboard,
   },
   {
     title: "Machine Learning & AI",
-    description: "Predict outcomes and build AI applications — from geospatial models to NLP and LLM products.",
+    description: "Explore data with machine learning and work on projects involving geospatial analysis, NLP and AI.",
     icon: BrainCircuit,
   },
   {
     title: "Data Engineering",
-    description: "Currently going deeper — pipelines, transformation, cloud platforms and scalable data systems.",
+    description: "Currently learning more about data pipelines, transformations, databases and cloud platforms.",
     icon: DatabaseZap,
   },
 ];
@@ -465,7 +465,7 @@ export const careerTimeline: CareerStage[] = [
 export const contact = {
   eyebrow: "Get in Touch",
   heading: "Let's Talk Data.",
-  text: "Have a data problem, analytics project or AI idea? I'd love to connect and explore what we can build.",
+  text: "I'm always happy to connect, learn from others and talk about data projects. Feel free to get in touch.",
   items: [
     { icon: MapPin, title: "Location", text: "Nairobi, Kenya" },
     { icon: Phone, title: "Phone", text: "+254 740 903 846", href: "tel:+254740903846" },
